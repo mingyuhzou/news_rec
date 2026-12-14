@@ -1,0 +1,12 @@
+--only-binary :all:
+torch==2.3.1
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+polars==1.17.1
+pyarrow==18.1.0
+tqdm==4.67.3
+transformers==4.46.3
+sentence-transformers==3.3.1
+scikit-learn==1.5.2
+tensorboard==2.18.0

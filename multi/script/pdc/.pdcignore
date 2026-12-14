@@ -1,0 +1,8 @@
+# Staging uses an allowlist. This file selects the CLI's
+# Python tar path, whose archive members are relative to file-dir.
+__pycache__/
+*.pyc
+.git/
+private/
+*.zip
+!/tmp/MINDlarge_train.zip
